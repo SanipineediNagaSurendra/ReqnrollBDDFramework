@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36121.58 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ReqnrollProjectBDD", "ReqnrollProjectBDD\ReqnrollProjectBDD.csproj", "{C58EBA0B-FB9B-4905-8447-2ACBBFD3CA36}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{C58EBA0B-FB9B-4905-8447-2ACBBFD3CA36}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C58EBA0B-FB9B-4905-8447-2ACBBFD3CA36}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C58EBA0B-FB9B-4905-8447-2ACBBFD3CA36}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C58EBA0B-FB9B-4905-8447-2ACBBFD3CA36}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {2B36D801-EDB5-43ED-B995-41C74ED1B63B}
+	EndGlobalSection
+EndGlobal
